@@ -28,3 +28,15 @@ const country = "Nepal";
 
 console.log(country);
 
+//mini task
+let studentName = "Binita";
+let agee = 20;
+const college = "Medhavi";
+let courseName = "BCSIT";
+let semester = "Seventh";
+
+console.log(studentName);
+console.log(agee);
+console.log(college);
+console.log(courseName);
+console.log(semester);
