@@ -6,14 +6,13 @@ console.log(name);
 console.log(name);
 console.log(name);
 
-let age;       // Declaration
+let age; // Declaration
 
-age = 20;      // Initialization
+age = 20; // Initialization
 
-age = 21;      // Reassignment
+age = 21; // Reassignment
 
 console.log(age);
-
 
 let age1 = 21;
 
